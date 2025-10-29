@@ -87,7 +87,7 @@ Aplicação web em React para gerenciar clientes, vendedores, itens de catálogo
 
 ## CORS e Headers
 - O backend exige CORS com origem do frontend:
-  - Atualize `WithOrigins` para incluir `http://localhost:5174`
+  - Atualize `WithOrigins` para incluir `http://localhost:5173`
 - Requisições com `Authorization` e `application/json` disparam preflight (`OPTIONS`).
 
 ## Problemas Comuns
