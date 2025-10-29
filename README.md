@@ -32,8 +32,8 @@ cd StoreOrdersApi
 dotnet restore
 dotnet run
 ```
-API disponível em: `http://localhost:5000`
-Swagger: `http://localhost:5000/swagger`
+API disponível em: `http://localhost:5090`
+Swagger: `http://localhost:5090/swagger`
 
 ### Frontend
 ```bash
@@ -67,7 +67,7 @@ Interface disponível em: `http://localhost:5173`
 
 **Frontend (.env):**
 ```
-VITE_API_BASE_URL=http://localhost:5000
+VITE_API_BASE_URL=http://localhost:5090
 ```
 
 ## 🧪 Testes
@@ -78,18 +78,6 @@ dotnet test
 ```
 
 ## 🚀 Deploy
-
-### Opções de Hospedagem Gratuita
-
-**Backend:**
-- Render (recomendado)
-- Railway
-- Fly.io
-
-**Frontend:**
-- Vercel (recomendado)
-- Netlify
-- GitHub Pages
 
 ### Configuração para Produção
 
