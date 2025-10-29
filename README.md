@@ -122,4 +122,4 @@ Este projeto foi desenvolvido como demonstração técnica.
 
 ## 👨‍💻 Autor
 
-Gabriel - [GitHub](https://github.com/seu-usuario)
+Gabriel - [GitHub](https://github.com/GabrielTelessss)
