@@ -93,7 +93,6 @@ Aplicação web em React para gerenciar clientes, vendedores, itens de catálogo
 ## Problemas Comuns
 - `401 Unauthorized`: token ausente/expirado; refaça login
 - `CORS blocked`: verifique origem no backend e `AllowAnyHeader/AllowAnyMethod`
-- Porta errada: frontend em `5173`, backend em `5090`
 
 ## Testes
 - Test runner: `Vitest` com ambiente `happy-dom`.
